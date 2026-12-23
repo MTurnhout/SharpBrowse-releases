@@ -13,7 +13,7 @@ installs SharpBrowse for you alone, without administrator rights, with a shortcu
 - **To remove it**, go to *Installed apps* in Windows' settings. Your tabs and settings stay unless you say that they should go too.
 - **Without installing:** take `SharpBrowse.exe` from the same release, put it in a folder of its own that you can write to, and run it.
 
-Both look for a new version once a day and update themselves; `SharpBrowse.exe --updates off` stops that. An update is only used when it is
+Both look for a new version once a day and update themselves; *About SharpBrowse* in the menu looks right away, and `SharpBrowse.exe --updates off` stops it. An update is only used when it is
 signed with SharpBrowse's own key. It needs Windows 10 2004 or later, 64-bit, and was only tried on Windows 11.
 
 Windows can say that it doesn't recognize the app, since it has no certificate of a known publisher: *More info*, then *Run anyway*.
