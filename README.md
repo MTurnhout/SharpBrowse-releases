@@ -2,7 +2,7 @@
 
 A small web browser for Windows, written from scratch in C#: its own HTML parser, CSS, layout and drawing (Direct2D), as one exe.
 
-It is an early experiment. There is no JavaScript yet, and no forms, signing in or video, so many sites don't work. Don't use it for
+It is an early experiment. There is no JavaScript yet, and no signing in or video, so many sites don't work. Don't use it for
 anything sensitive.
 
 ## Download
