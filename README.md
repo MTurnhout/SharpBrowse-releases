@@ -1,8 +1,11 @@
 # SharpBrowse
 
-A small web browser for Windows, written from scratch in C#: its own HTML parser, layout and drawing (Direct2D), as one exe.
+A small web browser for Windows, written from scratch in C#: its own HTML parser, CSS, layout and drawing (Direct2D), as one exe.
 
-It is an early experiment. There is no CSS, no images and no JavaScript yet, so most sites look bare. Don't use it for anything
-that matters.
+It is an early experiment. There is no JavaScript yet, and no forms, signing in, video or downloads, so many sites don't work. Don't use it for
+anything sensitive.
 
-This repository only holds the releases; there are none yet. The source code is not public.
+Download `SharpBrowse.exe` from the [latest release](https://github.com/MTurnhout/SharpBrowse-releases/releases/latest). It looks for a new version
+once a day and updates itself.
+
+This repository only holds the releases. The source code is not public.
