@@ -5,7 +5,19 @@ A small web browser for Windows, written from scratch in C#: its own HTML parser
 It is an early experiment. There is no JavaScript yet, and no forms, signing in, video or downloads, so many sites don't work. Don't use it for
 anything sensitive.
 
-Download `SharpBrowse.exe` from the [latest release](https://github.com/MTurnhout/SharpBrowse-releases/releases/latest). It looks for a new version
-once a day and updates itself.
+## Download
+
+Take `SharpBrowseSetup-x.y.z.exe` from the [latest release](https://github.com/MTurnhout/SharpBrowse-releases/releases/latest) and run it. It
+installs SharpBrowse for you alone, without administrator rights, with a shortcut in the Start menu. Your default browser stays the one it is.
+
+- **To remove it**, go to *Installed apps* in Windows' settings. Your tabs and settings stay unless you say that they should go too.
+- **Without installing:** take `SharpBrowse.exe` from the same release, put it in a folder of its own that you can write to, and run it.
+
+Both look for a new version once a day and update themselves; `SharpBrowse.exe --updates off` stops that. An update is only used when it is
+signed with SharpBrowse's own key. It needs Windows 10 2004 or later, 64-bit, and was only tried on Windows 11.
+
+Windows can say that it doesn't recognize the app, since it has no certificate of a known publisher: *More info*, then *Run anyway*.
+
+## About this repository
 
 This repository only holds the releases. The source code is not public.
