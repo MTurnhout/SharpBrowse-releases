@@ -10,7 +10,7 @@ anything sensitive.
 Take `SharpBrowseSetup-x.y.z.exe` from the [latest release](https://github.com/MTurnhout/SharpBrowse-releases/releases/latest) and run it. It
 installs SharpBrowse for you alone, without administrator rights, with a shortcut in the Start menu. Your default browser stays the one it is.
 
-- **To remove it**, go to *Installed apps* in Windows' settings. Your tabs and settings stay unless you say that they should go too.
+- **To remove it**, go to *Installed apps* in Windows' settings. Your history, bookmarks, tabs and settings stay unless you say that they should go too.
 - **Without installing:** take `SharpBrowse.exe` from the same release, put it in a folder of its own that you can write to, and run it.
 
 Both look for a new version once a day and update themselves; *About SharpBrowse* in the menu looks right away, and `SharpBrowse.exe --updates off` stops it. An update is only used when it is
