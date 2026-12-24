@@ -2,8 +2,10 @@
 
 A small web browser for Windows, written from scratch in C#: its own HTML parser, CSS, layout and drawing (Direct2D), as one exe.
 
-It is an early experiment. There is no JavaScript yet, and no signing in or video, so many sites don't work. Don't use it for
-anything sensitive.
+It is an early experiment. There is no JavaScript yet, and no video, so many sites don't work. Signing in works at sites that do it with an ordinary form; try it with an
+account that matters little first, and don't use it for anything sensitive.
+
+Only the site that you visit can keep cookies, encrypted on your disk; others with a picture or a file on its page get none.
 
 It blocks ads and trackers, by the lists EasyList and EasyPrivacy of [The EasyList authors](https://easylist.to/) (CC BY-SA 3.0). It gets those from easylist.to by itself, mostly every four days; that site sees
 your network address, but not what you open. The settings can turn it off, and the menu for one site.
