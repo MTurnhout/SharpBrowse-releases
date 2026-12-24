@@ -5,6 +5,9 @@ A small web browser for Windows, written from scratch in C#: its own HTML parser
 It is an early experiment. There is no JavaScript yet, and no signing in or video, so many sites don't work. Don't use it for
 anything sensitive.
 
+It blocks ads and trackers, by the lists EasyList and EasyPrivacy of [The EasyList authors](https://easylist.to/) (CC BY-SA 3.0). It gets those from easylist.to by itself, mostly every four days; that site sees
+your network address, but not what you open. The settings can turn it off, and the menu for one site.
+
 ## Download
 
 Take `SharpBrowseSetup-x.y.z.exe` from the [latest release](https://github.com/MTurnhout/SharpBrowse-releases/releases/latest) and run it. It
