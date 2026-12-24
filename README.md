@@ -8,7 +8,8 @@ account that matters little first, and don't use it for anything sensitive.
 Only the site that you visit can keep cookies, encrypted on your disk; others with a picture or a file on its page get none.
 
 It blocks ads and trackers, by the lists EasyList and EasyPrivacy of [The EasyList authors](https://easylist.to/) (CC BY-SA 3.0). It gets those from easylist.to by itself, mostly every four days; that site sees
-your network address, but not what you open. The settings can turn it off, and the menu for one site.
+your network address, but not what you open. The settings can turn it off, and the menu for one site. It also takes what tells companies where you came from out of addresses (`utm_source`,
+`fbclid` and the like), and with a right-click you can hide something on a site for good.
 
 ## Download
 
