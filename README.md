@@ -27,6 +27,7 @@ It is young, and one person's project. Many everyday sites work, YouTube and Git
 - **Before a page on the internet opens without encryption, it asks you.** It tries the encrypted way first, and remembers your answer for that site.
 - **What it asks for by itself:** GitHub for a new version, once a day, and [easylist.to](https://easylist.to/) for the lists against ads and trackers, mostly every four days. Both see your network address but not what you open, and you can turn off both. For secure
   sites it can also fetch a list of withdrawn certificates, or a missing one, from the company that issued the site's certificate.
+- **Secure DNS** is there to turn on: then the names of the sites you open are looked up over an encrypted connection, by Cloudflare, Quad9 or a server of your choice, and your network doesn't see those questions. The server you choose does.
 - **Search suggestions** are off. If you turn them on, what you type in the address bar goes to your search engine.
 
 *Help* in the menu has all of this in full.
