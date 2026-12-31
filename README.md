@@ -10,7 +10,7 @@ It is young, and one person's project. Many everyday sites work, YouTube and Git
 - **Blocks ads and trackers** from the start. You can turn that off for one site or for all, and hide something on a site for good with a right-click.
 - **What you'd expect of a browser:** tabs that come back, private windows, history, bookmarks, downloads, finding on a page, spell checking, zoom, dark mode, and suggestions in the address bar from your own history.
 - **Passwords** can be saved. They are encrypted on your computer, and Windows asks who is there before one is shown, copied or exported.
-- **Developer tools** (F12): elements and styles, console, scripts with breakpoints, network, speed, memory, storage and problems. An editor can debug a page in it too, with the debug adapter protocol.
+- **Developer tools** (F12): elements and styles, console, scripts with breakpoints, network, speed, memory, storage and problems, and a page in the size of a phone or a tablet, up to three sizes next to each other. An editor can debug a page in it too, with the debug adapter protocol.
 
 ## What it doesn't do yet
 
@@ -24,6 +24,7 @@ It is young, and one person's project. Many everyday sites work, YouTube and Git
 
 - There is no account, and SharpBrowse doesn't collect or send anything about how you use it. Your history, bookmarks, cookies and passwords stay on your computer.
 - Every page runs in a process of its own without rights: it can't get at your files. What sites embed in each other, such as a player, can't recognize you from one site to the next by cookies.
+- **Before a page on the internet opens without encryption, it asks you.** It tries the encrypted way first, and remembers your answer for that site.
 - **What it asks for by itself:** GitHub for a new version, once a day, and [easylist.to](https://easylist.to/) for the lists against ads and trackers, mostly every four days. Both see your network address but not what you open, and you can turn off both. For secure
   sites it can also fetch a list of withdrawn certificates, or a missing one, from the company that issued the site's certificate.
 - **Search suggestions** are off. If you turn them on, what you type in the address bar goes to your search engine.
